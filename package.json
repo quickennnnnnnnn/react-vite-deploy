@@ -1,6 +1,6 @@
 {
    "name": "myproject",
-   "homepage": "https://quickennnnnnnnn/ken.github.io/ken-portfolio/",
+   "homepage": "https://quickennnnnnnnn/ken.github.io/react-vite-deploy/",
    "private": true,
    "version": "0.0.0",
    "type": "module",
@@ -11,6 +11,7 @@
      "preview": "vite preview",
      "predeploy": "npm run build",
      "deploy": "gh-pages -d dist"
+
    },
   "dependencies": {
     "@radix-ui/react-slot": "^1.2.4",
